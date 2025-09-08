@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Edit</title>
+</head>
+<body>
+    <center>
+    <form method="post">
+        {% csrf_token %}
+
+        {% for i in data %}
+        <table border="1">
+            <tr>
+                <td>Title :</td>
+                <td><input type="text" name="title" value="{{i.tit}}"></td>
+            </tr>
+            <tr>
+                <td>Content :</td>
+                <td><input type="text" name="content" value="{{i.cont}}" ></td>
+            </tr>
+            <tr>
+                <td colspan="2"><button type="submit">Submit</button></td>
+            </tr>
+        </table>
+        {% endfor %}
+    </form>
+    </center>
+</body>
+</html>

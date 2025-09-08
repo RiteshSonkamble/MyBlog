@@ -1,0 +1,88 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block 'main' %}
+
+
+  <style>
+    body {
+      background: #41bb4a;
+    }
+    .card {
+      border: none;
+      border-radius: 10px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    }
+    .price {
+      font-size: 32px;
+      font-weight: bold;
+    }
+    .btn-pay {
+      background-color: #dd8761;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+    }
+    ul li {
+      list-style: none;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container py-5">
+    <div class="row text-center">
+      
+      <!-- BASIC -->
+      <div class="col-md-4 mb-4">
+        <div class="card p-4">
+          <h4>BASIC</h4>
+          <div class="price">$ 99</div>
+          <small class="text-muted">monthly</small>
+          <ul class="mt-4 text-start">
+            <li>✅ Post 30 blogs/month</li>
+            <li>❌ Turn Readers into Subscribers</li>
+            <li>❌ Add Paywalls to Selected Posts</li>
+            <li>❌ Setup Payment Schedules</li>
+          </ul>
+          <button class="btn-pay mt-3">Select And Pay</button>
+        </div>
+      </div>
+
+      <!-- STANDARD -->
+      <div class="col-md-4 mb-4">
+        <div class="card p-4">
+          <h4>Standard</h4>
+          <div class="price">$ 199</div>
+          <small class="text-muted">monthly</small>
+          <ul class="mt-4 text-start">
+            <li>✅ Post 100 blogs/month</li>
+            <li>✅ Turn Readers into Subscribers</li>
+            <li>❌ Add Paywalls to Selected Posts</li>
+            <li>❌ Setup Payment Schedules</li>
+          </ul>
+          <button class="btn-pay mt-3">Select And Pay</button>
+        </div>
+      </div>
+
+      <!-- PREMIUM -->
+      <div class="col-md-4 mb-4">
+        <div class="card p-4">
+          <h4>Premium</h4>
+          <div class="price">$ 299</div>
+          <small class="text-muted">monthly</small>
+          <ul class="mt-4 text-start">
+            <li>✅ Post unlimited blogs/month</li>
+            <li>✅ Turn Readers into Subscribers</li>
+            <li>✅ Add Paywalls to Selected Posts</li>
+            <li>✅ Setup Payment Schedules</li>
+          </ul>
+          <button class="btn-pay mt-3">Select And Pay</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+{% endblock 'main' %}

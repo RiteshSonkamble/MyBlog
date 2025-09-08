@@ -1,0 +1,67 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Registration</title>
+
+    <link rel="stylesheet" href="{% static 'css/bootstrap.min.css' %}">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body style="background-color: rgb(88, 209, 102);">
+    <div class="text-center mt-5 fs-1 ">
+        <h2 class="text-dark">Sign Up Form</h2>
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-5 mx-auto shadow p-3 mt-5">
+                {% if errmsg %}
+                <div class="alert alert-danger" role="alert">
+                    {{errmsg}}
+                </div>
+                {% endif %}
+
+                <form method="post" > 
+                    {% csrf_token %}
+                    <div class="mb-2">
+                        <label for="Input1" class="form-label">Username:</label>
+                        <input type="text" name="uname" class="form-control" id="Input1">
+                    </div>
+                    <div class="mb-2">
+                        <label for="Input2" class="form-label">Email:</label>
+                        <input type="email" name="uemail" class="form-control" id="Input2">
+                    </div>
+                    <div class="mb-2">
+                        <label for="Input3" class="form-label">Password:</label>
+                        <input type="password" name="upass" class="form-control" id="Input3" >
+                    </div>
+                    <div class="mb-2">
+                        <label for="Input4" class="form-label">Confirm Password:</label>
+                        <input type="password" name="ucpass" class="form-control" id="Input4">
+                    </div>
+
+                    <div style="margin-top: 15px;">
+                        <label>
+                            <input type="checkbox" name="terms" required>
+                            I Agree To The <a href="#" target="_blank">Terms & Conditions</a>
+                        </label>
+                    </div>
+                    <div class="mb-2 text-center py-3">
+                        <input type="submit" value="SIGN UP" class="btn btn-danger btn-center">
+                    </div>
+                    <div class="text-center">
+                        &nbsp;&nbsp; Already Have an Account?&nbsp;&nbsp;<a href="/login">Login Now</a>
+                    </div>
+                    <div class="text-center">
+                        <p>Go to Home Page<a href="/content"> Home</a></p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+        <script src="{% static 'js/bootstrap.min.js' %}"></script>
+        <script src="{% static 'js/popper.js' %}"></script>
+</body>
+</html>
